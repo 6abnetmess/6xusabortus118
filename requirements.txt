@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standart]
+sqlalchemy
+alembic
+psycorg2-binary
+pyjwt[crypto]
+python-multipart
+bcrypt
+passlib
+websockets
+python-dotenv
